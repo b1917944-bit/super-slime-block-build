@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "super_slime_block",
+  "version": "${version}",
+  "name": "Super Slime Block",
+  "description": "A slime block that launches entities much higher than a vanilla slime block.",
+  "authors": ["DLR kor"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.dlrkor.superslime.SuperSlimeMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
